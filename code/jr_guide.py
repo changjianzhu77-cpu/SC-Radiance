@@ -5,7 +5,7 @@ from types import SimpleNamespace
 import torch
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]/'jr'
-SCENES=('bicycle','flowers','train','grass','sculpture')
+SCENES=('grass','sculpture')
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def config(scene,kind):

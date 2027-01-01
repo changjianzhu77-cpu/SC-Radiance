@@ -4,7 +4,7 @@ import argparse, json,zipfile,shutil,hashlib
 p=argparse.ArgumentParser()
 p.add_argument('mode',choices=['score','render','project','train'])
 p.add_argument('assets',type=Path)
-p.add_argument('--scene',choices=['bicycle','flowers','train','grass','sculpture'])
+p.add_argument('--scene',choices=['grass','sculpture'])
 a=p.parse_args()
 r=Path(__file__).resolve().parents[1]
 checks={l[66:]:l[:64] for l in (r/'SHA256SUMS').read_text().splitlines()}
@@ -24,7 +24,7 @@ if a.mode=='train':
     assert not list(r.glob('*-field.npz')) and not list((r/'jr').glob('disk*'))
     for d in ['fusion','ensemble4']:
         (r/'jr'/d).rename(r/'jr'/('published_'+d))
-for s in ([a.scene] if a.scene else ['bicycle','flowers','train','grass','sculpture']):
+for s in ([a.scene] if a.scene else ['grass','sculpture']):
     unpack(s+'-inputs.zip')
     if a.mode=='score':unpack(s+'-png.zip')
     if a.mode in ('render','project'):

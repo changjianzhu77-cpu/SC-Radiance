@@ -62,7 +62,7 @@ if __name__=='__main__':
  init()
  scorer=AlexLPIPS().cuda().eval()
  for v in ('','b','c'):
-    for s in ['flowers','bicycle','train','grass','sculpture']:
+    for s in ['grass','sculpture']:
         while not (path4(v)(s,'validation')[0]/'done.json').exists():time.sleep(10)
         cache(s,v,'validation')
         if v=='c':select(s,scorer)

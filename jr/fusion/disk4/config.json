@@ -2,18 +2,12 @@
   "code": "b3669af8e511e3612a24abc0bb2173839c50f1d6cf4321c3e76cae483040f6dc",
   "perceptual": 0.045,
   "query_count": {
-    "bicycle": 16,
-    "flowers": 22,
-    "train": 38,
     "grass": 48,
     "sculpture": 48
   },
   "seed": 42,
   "steps": 20000,
   "inner": {
-    "bicycle": "a0763edf274e28e1a0c41b2814c35cf28bf1724df298aa90ee794223d692ac12",
-    "flowers": "66efee6d1546281e305d812d01e0ffd1edb6f6980b743715abb62dbfbbd8fa44",
-    "train": "817a34a9bcaf590f1fe81f9216fc21ba2055e727f442f7bddc6c3483cc85ad33",
     "grass": "456320e5deb5249698ca76ce786b745baed1e6860b5c77da5af36c83af56310b",
     "sculpture": "e419b1ab7ed00f40ec54f7a8c4e8f1a0d9eb05469ad3edc00107fd060c7b44ff"
   },
